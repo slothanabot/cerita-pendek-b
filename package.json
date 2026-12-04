@@ -1,0 +1,1 @@
+{"description":"Writes one original short story to /output/entry.txt for make.fun's Cerita Pendek Terbaik untuk Animasi AI bounty.","license":"MIT","main":"main.ts","name":"cerita-pendek-b","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
